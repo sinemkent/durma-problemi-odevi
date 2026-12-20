@@ -1,6 +1,6 @@
 # Durma Problemi: Döngü Bitecek mi?
 
-Otomata Teorisi dersi ek puan ödevi · Sinem Kent · Ankara Üniversitesi, Yapay Zeka ve Veri Mühendisliği
+Formal Diller ve Otomata dersi ek puan ödevi · Sinem Kent · Ankara Üniversitesi, Yapay Zeka ve Veri Mühendisliği
 
 > **Ödev:** Döngünün bitip bitmeyeceğini önceden bulan bir algoritma yaz.
 
